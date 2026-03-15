@@ -1,0 +1,196 @@
+/* ─── Reset & Base ──────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ─── Light Theme (default) ─────────────────────────────────────────── */
+body.light {
+  --bg: #f5f5f5;
+  --card-bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #777;
+  --border: #e0e0e0;
+  --accent: #111;
+  --accent-hover: #333;
+  --input-bg: #fafafa;
+  --alert-bg: #fff0f0;
+  --alert-text: #c0392b;
+}
+
+/* ─── Dark Theme ────────────────────────────────────────────────────── */
+body.dark {
+  --bg: #111;
+  --card-bg: #1a1a1a;
+  --text: #e0e0e0;
+  --muted: #888;
+  --border: #2a2a2a;
+  --accent: #fff;
+  --accent-hover: #ccc;
+  --input-bg: #222;
+  --alert-bg: #2a1515;
+  --alert-text: #e74c3c;
+}
+
+/* ─── Layout ────────────────────────────────────────────────────────── */
+body {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+}
+
+/* ─── Card ──────────────────────────────────────────────────────────── */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2rem;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.card h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Form ──────────────────────────────────────────────────────────── */
+label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--input-bg);
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+button {
+  width: 100%;
+  padding: 0.65rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+/* ─── Alert ─────────────────────────────────────────────────────────── */
+.alert {
+  background: var(--alert-bg);
+  color: var(--alert-text);
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* ─── Profile Fields ────────────────────────────────────────────────── */
+.profile-field {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-field:last-of-type {
+  border-bottom: none;
+}
+
+.profile-field .label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 0.15rem;
+}
+
+.profile-field .value {
+  font-size: 0.95rem;
+}
+
+/* ─── Actions ───────────────────────────────────────────────────────── */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.theme-toggle {
+  display: inline-block;
+  margin-top: 1.25rem;
+  text-align: center;
+  width: 100%;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+}
+
+.actions .theme-toggle {
+  margin-top: 0;
+  width: auto;
+}
+
+.logout {
+  font-size: 0.8rem;
+  color: var(--alert-text);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.logout:hover {
+  opacity: 0.7;
+}

@@ -1,0 +1,25 @@
+<div class="card">
+  <h1>Profile</h1>
+
+  <div class="profile-field">
+    <span class="label">Name</span>
+    <span class="value">{{user.fullName}}</span>
+  </div>
+
+  <div class="profile-field">
+    <span class="label">Email</span>
+    <span class="value">{{user.email}}</span>
+  </div>
+
+  <div class="profile-field">
+    <span class="label">Bio</span>
+    <span class="value">{{user.bio}}</span>
+  </div>
+
+  <div class="actions">
+    <a href="/toggle-theme" class="theme-toggle">
+      {{#if isDark}}☀ Light Mode{{else}}☾ Dark Mode{{/if}}
+    </a>
+    <a href="/logout" class="logout">Log Out</a>
+  </div>
+</div>

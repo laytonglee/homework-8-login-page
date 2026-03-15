@@ -1,0 +1,22 @@
+<div class="card">
+  <h1>Sign In</h1>
+  <p class="subtitle">Enter your credentials to continue</p>
+
+  {{#if error}}
+    <div class="alert">{{error}}</div>
+  {{/if}}
+
+  <form method="POST" action="/login">
+    <label for="username">Username</label>
+    <input type="text" id="username" name="username" placeholder="username" required autofocus>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" placeholder="••••••••" required>
+
+    <button type="submit">Log In</button>
+  </form>
+
+  <a href="/toggle-theme" class="theme-toggle">
+    {{#if isDark}}☀ Light Mode{{else}}☾ Dark Mode{{/if}}
+  </a>
+</div>
